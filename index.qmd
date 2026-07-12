@@ -1,11 +1,44 @@
+
+````markdown
+
 ---
-title: "riamitakistiana-project"
+title: "Home"
 ---
 
-This is a Quarto website.
+# Riamita Kistiana
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+### Sociology Education | Education Research | Student Wellbeing
 
-```{r}
-1 + 1
-```
+Welcome to my academic website.
+
+I am a graduate of the Sociology Education Program at Universitas Negeri Yogyakarta with research interests in:
+
+- Student Wellbeing
+- Educational Assessment
+- Mathematics Education
+- PISA Studies
+- Gender and Education
+- Quantitative Research
+
+## Research Interests
+
+My current research focuses on the relationship between student wellbeing and academic achievement using the OECD PISA 2022 database.
+
+## Education
+
+**Universitas Negeri Yogyakarta**
+
+Bachelor of Sociology Education
+
+GPA: **3.83/4.00**
+
+Highest Honors
+
+## Contact
+
+Email:
+<riamitakistiana@gmail.com>
+
+GitHub:
+<https://github.com/riamitakistiana>
+
