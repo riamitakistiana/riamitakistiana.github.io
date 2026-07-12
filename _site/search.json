@@ -4,7 +4,28 @@
     "href": "index.html",
     "title": "Home",
     "section": "",
-    "text": "````markdown"
+    "text": "Welcome to my academic website.\nI am a graduate of the Sociology Education Program at Universitas Negeri Yogyakarta with research interests in:\n\nStudent Wellbeing\nEducational Assessment\nMathematics Education\nPISA Studies\nGender and Education\nQuantitative Research\n\n\n\n\nMy current research focuses on the relationship between student wellbeing and academic achievement using the OECD PISA 2022 database.\n\n\n\nUniversitas Negeri Yogyakarta\nBachelor of Sociology Education\nGPA: 3.83/4.00\nHighest Honors\n\n\n\nEmail: riamitakistiana@gmail.com\nGitHub: https://github.com/riamitakistiana"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Home",
+    "section": "",
+    "text": "My current research focuses on the relationship between student wellbeing and academic achievement using the OECD PISA 2022 database."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Home",
+    "section": "",
+    "text": "Universitas Negeri Yogyakarta\nBachelor of Sociology Education\nGPA: 3.83/4.00\nHighest Honors"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Home",
+    "section": "",
+    "text": "Email: riamitakistiana@gmail.com\nGitHub: https://github.com/riamitakistiana"
   },
   {
     "objectID": "about.html",
@@ -12,26 +33,5 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "Home",
-    "section": "Research Interests",
-    "text": "Research Interests\nMy current research focuses on the relationship between student wellbeing and academic achievement using the OECD PISA 2022 database."
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Home",
-    "section": "Education",
-    "text": "Education\nUniversitas Negeri Yogyakarta\nBachelor of Sociology Education\nGPA: 3.83/4.00\nHighest Honors"
-  },
-  {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "Home",
-    "section": "Contact",
-    "text": "Contact\nEmail: riamitakistiana@gmail.com\nGitHub: https://github.com/riamitakistiana"
   }
 ]

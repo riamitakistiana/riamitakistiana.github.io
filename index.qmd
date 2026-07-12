@@ -1,24 +1,21 @@
-
-````markdown
-
 ---
 title: "Home"
 ---
 
 # Riamita Kistiana
 
-### Sociology Education | Education Research | Student Wellbeing
+### Sociology Education \| Education Research \| Student Wellbeing
 
 Welcome to my academic website.
 
 I am a graduate of the Sociology Education Program at Universitas Negeri Yogyakarta with research interests in:
 
-- Student Wellbeing
-- Educational Assessment
-- Mathematics Education
-- PISA Studies
-- Gender and Education
-- Quantitative Research
+-   Student Wellbeing
+-   Educational Assessment
+-   Mathematics Education
+-   PISA Studies
+-   Gender and Education
+-   Quantitative Research
 
 ## Research Interests
 
@@ -36,9 +33,6 @@ Highest Honors
 
 ## Contact
 
-Email:
-<riamitakistiana@gmail.com>
+Email: [riamitakistiana\@gmail.com](mailto:riamitakistiana@gmail.com){.email}
 
-GitHub:
-<https://github.com/riamitakistiana>
-
+GitHub: <https://github.com/riamitakistiana>
